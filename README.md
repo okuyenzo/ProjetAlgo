@@ -12,3 +12,14 @@ Application console en langage C simulant un distributeur automatique de boisson
 ```bash
 make
 ./distributeur
+```
+
+## Planning prévisionnel
+* **16/12/2026 (Lancement) :** Création du dépôt public GitHub, constitution de l'équipe et répartition des rôles.
+* **18/12/2026 (Jalon 1) :** `README.md` complet, dépôt des 4 fichiers `.h` (contrats), création des *Issues* et 1er compte rendu.
+* **27/12/2026 (Jalon 2 - v0.5) :** Première version étiquetée qui compile sans avertissement et exécute un scénario de vente complet.
+* **03/01/2027 (Rendu final - v1.0+) :** Évolutions supplémentaires, rapport PDF (5-8 pages), diaporama et archive déposés sur SharePoint.
+* **04/01/2027 (Soutenance) :** Présentation orale de 8 minutes et questions du jury.
+
+## Déclaration d'usage de l'IA
+Conformément aux consignes du projet, l'équipe déclare avoir utilisé une intelligence artificielle comme outil d'aide à l'organisation du dépôt GitHub.
