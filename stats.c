@@ -35,7 +35,7 @@ void ajouter_vente_tableau2D(int tab2D[7][NB_BOISSONS], int jour, int index_bois
 
 
 double recette_jour(int jour, int tab2D[7][NB_BOISSONS]){
-	if (jour<=0 && jour>7){
+	if (jour<=0 || jour>7){
 		printf("Veuillez rentrer un jour entre 1 et 7\n");
 		return 0;
 	}
@@ -112,7 +112,7 @@ void bilan_jour(int jour, int tab2D[7][NB_BOISSONS], double rec_jour){
 
 void bilan_semaine(int tab2D[7][NB_BOISSONS], double rec_jour, double rec_semaine){
 	
-	if (rec_jour>=0){
+	if (rec_jour>=0 && rec_semaine>=rec_jour){
 		for(int i=1; i<=7; i++){
 			bilan_jour(i, tab2D, rec_jour);
 		}
