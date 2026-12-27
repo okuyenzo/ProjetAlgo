@@ -13,8 +13,30 @@ int quantites_caisse[6] = {0, 0, 0, 0, 0, 0};
 int prix[NB_BOISSONS];
 int stocks[NB_BOISSONS];
 int tableau2D[7][NB_BOISSONS];
-
+int jour = 1;
 int code_proprietaire = 0;
+
+
+
+
+
+
+
+int lire_entier(int min, int max){
+    int v = 0;
+    while(scanf("%d", &v) != 1 || v < min || v > max){
+        int c;
+        while((c = getchar()) != '\n' && c != EOF);
+        if(c == EOF) exit(EXIT_FAILURE);
+        printf("Saisie invalide, recommencez : ");
+    }
+    return v;
+}
+
+
+
+
+
 
 
 
@@ -229,10 +251,12 @@ void menuPrincipal(){
                     choix = 0;
                 }
                 break;
+            }
                 
         }
     }while(choix != 8);
 }
+
 
 
 
@@ -263,18 +287,18 @@ void menuProprietaire(){
             reapprovisionner_stocks(stocks);
             break;
 
-        case 2: 
-            int recette = recette_jour(jour, tableau2D, prix);
-
+        case 2: {
+            double recette = recette_jour(jour, tableau2D);
             bilan_jour(jour, tableau2D, recette);
             break;
-        
+        }
 
-        case 3: 
-            int recette = recette_semaine(jour, tableau2D, prix);
-
-            bilan_semaine(jour, tableau2D, recette);
+        case 3: {
+            double recette = recette_jour(jour, tableau2D);
+            double semaine = recette_semaine(tableau2D);
+            bilan_semaine(tableau2D, recette, semaine);
             break;
+        }
         
 
         case 4:

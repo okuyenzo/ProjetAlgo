@@ -8,10 +8,10 @@
 void initialiser_catalogue(int prix[NB_BOISSONS], int stocks[NB_BOISSONS]) {
 
     prix[0] = 80;   // 1 - Capuccino
-    prix[1] = 50;   // 2 - Expresso
-    prix[2] = 70;   // 3 - Chocolat
-    prix[3] = 60;   // 4 - The citron
-    prix[4] = 90;   // 5 - Potage
+    prix[1] = 70;   // 2 - Expresso
+    prix[2] = 120;   // 3 - Chocolat
+    prix[3] = 110;   // 4 - The citron
+    prix[4] = 180;   // 5 - Potage
 
     for (int i = 0; i < NB_BOISSONS; i++) {
         stocks[i] = 0;
