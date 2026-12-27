@@ -5,7 +5,7 @@
 
 #include <stdlib.h>
 #include <stdio.h>
-#define NB_BOISSONS 6
+#define NB_BOISSONS 5
 
 
 void initialiser_tableau2D(int tab2D[7][NB_BOISSONS]){
@@ -21,11 +21,11 @@ void initialiser_tableau2D(int tab2D[7][NB_BOISSONS]){
 
 
 void ajouter_vente_tableau2D(int tab2D[7][NB_BOISSONS], int jour, int index_boisson){
-	if (jour>0 && jour<=7 && index_boisson>0 && index_boisson<=5){
+	if (jour>1 && jour<=7 && index_boisson>=0 && index_boisson<=5){
 		tab2D[jour-1][index_boisson] += 1;
 	}
 	else{
-		printf("Veuillez rentrer un jour entre 1 et 7 et un indice de boisson entre 1 et 5\n");
+		//printf("Veuillez rentrer un jour entre 1 et 7 et un indice de boisson entre 1 et 5\n");
 	}
 }
 

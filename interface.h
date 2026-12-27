@@ -11,4 +11,7 @@ void menuPrincipal();
 void menuProprietaire();
 void effectuer_achat(int index_boisson);
 
+
+int lire_entier(int min, int max);
+
 #endif
